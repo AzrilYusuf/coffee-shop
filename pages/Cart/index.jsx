@@ -38,7 +38,7 @@ const Cart = ({ navigation }) => {
                   backgroundColor: 'white', borderRadius: 20, padding: 10,
                   marginBottom: 15, elevation: 5, shadowColor: 'black',
                 }}
-                onPress={() => navigation.navigate('Prodak')}
+                onPress={() => navigation.navigate('Product')}
               >
                 <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
                   <View style={{ flexDirection: 'row' }}>

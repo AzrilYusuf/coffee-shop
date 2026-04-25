@@ -67,7 +67,7 @@ const Home = ({ navigation }) => {
             <TouchableOpacity
               activeOpacity={0.7}
               style={styles.productCard}
-              onPress={() => navigation.navigate('Prodak')}
+              onPress={() => navigation.navigate('Product')}
             >
               <Image source={PhotoCoffe} style={styles.productImage} />
               <View style={styles.productHeader}>
