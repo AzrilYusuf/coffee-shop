@@ -1,6 +1,6 @@
 import { createStackNavigator } from '@react-navigation/stack';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
-import { Home, Splashscreen, Favorite, Cart, Profile, Prodak } from '../pages';
+import { Home, SplashScreen, Favorite, Cart, Profile, Product } from '../pages';
 import { BottomTabs } from '../components';
 
 const Stack = createStackNavigator();
@@ -26,8 +26,8 @@ const Router = () => {
       initialRouteName="MainApp"
       screenOptions={{ headerShown: false }}
     >
-      <Stack.Screen name="Splashscreen" component={Splashscreen} />
-      <Stack.Screen name="Prodak" component={Prodak} />
+      <Stack.Screen name="SplashScreen" component={SplashScreen} />
+      <Stack.Screen name="Product" component={Product} />
       <Stack.Screen name="MainApp" component={MainApp} />
     </Stack.Navigator>
   );

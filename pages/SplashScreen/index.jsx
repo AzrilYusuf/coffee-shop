@@ -1,7 +1,7 @@
 import { StyleSheet, Text, View, Image, ImageBackground, TouchableOpacity } from 'react-native';
 import { BackgroundS, SplashS } from '../../assets/images';
 
-const Splashscreen = ({ navigation }) => {
+const SplashScreen = ({ navigation }) => {
   return (
     <View style={styles.container}>
       <ImageBackground source={BackgroundS} style={styles.background}>
@@ -26,7 +26,7 @@ const Splashscreen = ({ navigation }) => {
   );
 };
 
-export default Splashscreen;
+export default SplashScreen;
 
 const styles = StyleSheet.create({
   container: { flex: 1 },
